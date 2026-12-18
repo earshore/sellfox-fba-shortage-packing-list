@@ -1,0 +1,28 @@
+# credentials & local runtime config (NEVER commit)
+config.json
+token.json
+.sellfox_skill/
+ip_block_last.json
+.env
+
+# generated outputs / business data (NEVER commit)
+output/
+work/
+*.pdf
+*.zip
+*.xlsx
+*.csv
+*.json
+!config.example.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

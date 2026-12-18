@@ -1,0 +1,8 @@
+{
+  "client_id": "YOUR_SELLFOX_CLIENT_ID",
+  "client_secret": "YOUR_SELLFOX_CLIENT_SECRET",
+  "base_url": "https://openapi.sellfox.com",
+  "proxy": "",
+  "token_file": "",
+  "min_interval": 1.05
+}
