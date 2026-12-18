@@ -14,7 +14,7 @@ lark-cli facts (learned the hard way):
 Usage:
   python scripts/send_feishu.py --chat-id oc_xxx \
       --file output/5组_少收货件装箱单_12票_2026-12-18.zip \
-      --markdown work/note.md --receipt work/receipt.json --expect "FBA15XXXXXX,5组"
+      --markdown work/note.md --receipt work/receipt.json --expect "少收,5组"
 """
 from __future__ import annotations
 
